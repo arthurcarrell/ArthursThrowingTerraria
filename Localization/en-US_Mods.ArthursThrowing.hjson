@@ -1,0 +1,41 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	TestSword: {
+		DisplayName: Test Sword
+		Tooltip:
+			'''
+			Template of an item
+			Replacing this tooltip is duty 
+			It's snowing on Mt.Fuji
+			'''
+	}
+
+	JarOfEyes: {
+		DisplayName: Jar Of Eyes
+		Tooltip: Throw a homing eye
+	}
+
+	DeckOfCards: {
+		DisplayName: Deck Of Cards
+		Tooltip:
+			'''
+			Throws different cards
+
+			Ace of Clubs: Slows enemies
+			Ace of Diamonds: Deals more damage
+			Ace of Spades: Pierces enemies
+			Ace of Hearts: Confuses enemies
+			'''
+	}
+}
+
+DamageClasses.ThrowingClass.DisplayName: throwing damage
+
+Projectiles: {
+	HomingEye.DisplayName: Homing Eye
+	AceOfSpades.DisplayName: Ace Of Spades
+	AceOfHearts.DisplayName: Ace Of Hearts
+	AceOfDiamonds.DisplayName: Ace Of Diamonds
+	AceOfClubs.DisplayName: Ace Of Clubs
+}

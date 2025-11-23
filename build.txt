@@ -1,0 +1,3 @@
+displayName = Arthurs Throwing Class
+author = ArthurCarrell
+version = 0.1
